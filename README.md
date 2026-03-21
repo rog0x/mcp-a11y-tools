@@ -1,3 +1,5 @@
+[![MCP Server](https://glama.ai/mcp/servers/rog0x/mcp-a11y-tools/badges/score.svg)](https://glama.ai/mcp/servers/rog0x/mcp-a11y-tools)
+
 # mcp-a11y-tools
 
 Web accessibility analysis tools for AI agents, served over the Model Context Protocol (MCP).
